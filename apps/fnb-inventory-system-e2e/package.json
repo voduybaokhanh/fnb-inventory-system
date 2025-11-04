@@ -1,0 +1,26 @@
+{
+  "name": "@fnb-inventory-system/fnb-inventory-system-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@fnb-inventory-system/fnb-inventory-system"
+    ],
+    "targets": {
+      "e2e": {
+        "executor": "@nx/jest:jest",
+        "outputs": [
+          "{projectRoot}/test-output/jest/coverage"
+        ],
+        "options": {
+          "jestConfig": "apps/fnb-inventory-system-e2e/jest.config.ts",
+          "passWithNoTests": true
+        },
+        "dependsOn": [
+          "@fnb-inventory-system/fnb-inventory-system:build",
+          "@fnb-inventory-system/fnb-inventory-system:serve"
+        ]
+      }
+    }
+  }
+}

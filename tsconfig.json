@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/fnb-inventory-system-e2e"
+    },
+    {
+      "path": "./apps/fnb-inventory-system"
+    }
+  ]
+}
